@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "922829896066",
+    "project_id": "farhannews",
+    "storage_bucket": "farhannews.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:922829896066:android:fdc1833011f2611c78b79b",
+        "android_client_info": {
+          "package_name": "com.example.firebase_farhan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7huaV5BEN4HGR-mfdkIF4L_qpzdvTXYE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
